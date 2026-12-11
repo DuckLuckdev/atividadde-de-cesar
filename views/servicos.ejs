@@ -1,0 +1,17 @@
+<%- include('partials/header') %>
+
+<section>
+  <h2>Nossos Serviços</h2>
+  <p>Confira o que oferecemos para o seu negócio:</p>
+  <div class="cards">
+    <% servicos.forEach(servico => { %>
+      <div class="card">
+        <h3><%= servico.nome %></h3>
+        <p><%= servico.descricao %></p>
+      </div>
+    <% }) %>
+  </div>
+  <a href="/contato" class="btn">Solicite um Orçamento</a>
+</section>
+
+<%- include('partials/footer') %>
